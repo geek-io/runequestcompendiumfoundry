@@ -10,3 +10,4 @@ node_modules/
 *.zip
 *.tar.gz
 __pycache__/
+dist/

@@ -10,7 +10,26 @@ A Foundry VTT v14 module for the **RuneQuest: Roleplaying in Glorantha** system 
 All my work is always free, but a little bit of help is always appreciated!  
 <a href="https://patreon.com/geekioshow"><img src="assets/Patreon-Logo.png" alt="All my work is always free, but a little bit of help is always appreciated" width="240"></a>
 
-**Book content stays private.** The packs are built from your own copies of the books. Their text is Chaosium's copyright, so `packs/` and `packs/_source/` are ignored by git: keep them on your own server and out of the public repository.
+**No book text is included.** Every entry has its stats and points to its book and page, for example "See *The Red Book of Magic*, p. 13."
+
+## Installation
+
+In Foundry VTT v14, go to **Add-on Modules → Install Module**, paste this manifest URL into **Manifest URL**, and click **Install**:
+
+```
+https://github.com/geek-io/runequestcompendiumfoundry/releases/latest/download/module.json
+```
+
+**Full edition from your own books.** `packs/` and `packs/_source/` hold the books' text, which is Chaosium's copyright, so git ignores them: keep them on your own server. Installing from the manifest URL replaces the module folder, so don't do that on a server that runs the full edition.
+
+# v 0.1.5
+
+**First public release.** The module can now be installed and updated from its manifest URL (see *Installation* above).
+
+- **No book text.** Descriptions from the books are replaced by the book and page. Stats, Runes, points, ranges, prices and links are the same as before.
+- **Left out:** the *NPCs & Creatures* compendium (the Core Rulebook's pregenerated adventurers and four animals), cult holy days, and the cultural stereotypes and suggested occupations in the homelands.
+- **What's in it:** 2,341 entries in 15 compendiums, including the Glorantha Bestiary creatures, the species templates and the homelands.
+- **Build tools:** `tools/make-public.mjs` makes this text-free data (`public/_source/`) from a full build, and `npm run build:public` packs it.
 
 # v 0.1.4
 
