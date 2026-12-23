@@ -1,0 +1,28 @@
+<section class="rqgcb-results">
+  <header class="rqgcb-results-header">
+    <span class="rqgcb-total">{{localize "RQGCB.Browser.Results" count=total}}</span>
+    <span class="rqgcb-sort">
+      <a data-action="sortBy" data-key="name" class="{{#if (eq sort.key 'name')}}active{{/if}}">{{localize "RQGCB.Sort.Name"}}</a>
+      <a data-action="sortBy" data-key="type" class="{{#if (eq sort.key 'type')}}active{{/if}}">{{localize "RQGCB.Sort.Type"}}</a>
+      <a data-action="sortBy" data-key="points" class="{{#if (eq sort.key 'points')}}active{{/if}}">{{localize "RQGCB.Sort.Points"}}</a>
+      <a data-action="sortBy" data-key="price" class="{{#if (eq sort.key 'price')}}active{{/if}}">{{localize "RQGCB.Sort.Price"}}</a>
+      <a data-action="sortBy" data-key="folder" class="{{#if (eq sort.key 'folder')}}active{{/if}}">{{localize "RQGCB.Sort.Folder"}}</a>
+    </span>
+  </header>
+  <ol class="rqgcb-list">
+    {{#each rows}}
+    <li class="rqgcb-row {{#if selected}}selected{{/if}}" draggable="true" data-uuid="{{uuid}}" data-tooltip="{{localize 'RQGCB.Browser.DragHint'}}">
+      <img class="rqgcb-img" src="{{img}}" alt="" loading="lazy">
+      <div class="rqgcb-main">
+        <span class="rqgcb-name">{{name}}</span>
+        <span class="rqgcb-sub"><i class="{{typeIcon}}"></i> {{typeLabel}}{{#if runeText}} · {{runeText}}{{/if}}{{#if folder}} · {{folder}}{{/if}}</span>
+      </div>
+      <span class="rqgcb-detail">{{detail}}</span>
+      <a class="rqgcb-row-btn" data-action="openSheet" data-tooltip="{{localize 'RQGCB.Browser.OpenSheet'}}"><i class="fa-solid fa-up-right-from-square"></i></a>
+    </li>
+    {{else}}
+    <li class="rqgcb-empty">{{localize "RQGCB.Browser.NoResults"}}</li>
+    {{/each}}
+    {{#if more}}<li class="rqgcb-more"><button type="button" data-action="showMore">{{localize "RQGCB.Browser.ShowMore"}}</button></li>{{/if}}
+  </ol>
+</section>

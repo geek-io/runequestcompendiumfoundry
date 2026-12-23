@@ -1,0 +1,24 @@
+<section class="rqgcb-preview">
+  {{#if selected}}
+  <header class="rqgcb-preview-header">
+    <img src="{{selected.img}}" alt="">
+    <div>
+      <h2>{{selected.name}}</h2>
+      <span class="rqgcb-sub">{{selected.typeLabel}}</span>
+    </div>
+  </header>
+  <dl class="rqgcb-facts">
+    {{#each selected.facts}}<dt>{{label}}</dt><dd>{{value}}</dd>{{/each}}
+  </dl>
+  <div class="rqgcb-preview-actions" data-uuid="{{selected.uuid}}">
+    <button type="button" data-action="openSheet"><i class="fa-solid fa-up-right-from-square"></i> {{localize "RQGCB.Browser.OpenSheet"}}</button>
+    <button type="button" data-action="importEntry"><i class="fa-solid fa-download"></i> {{localize "RQGCB.Browser.Import"}}</button>
+  </div>
+  <div class="rqgcb-preview-body">{{{selected.enriched}}}</div>
+  {{else}}
+  <div class="rqgcb-preview-empty">
+    <i class="fa-solid fa-book-atlas"></i>
+    <p>{{localize "RQGCB.Browser.PreviewEmpty"}}</p>
+  </div>
+  {{/if}}
+</section>

@@ -1,0 +1,306 @@
+{
+  "id": "runequestcompendiumfoundry",
+  "title": "RuneQuest: Glorantha Compendium",
+  "description": "Compendium packs for the RuneQuest: Roleplaying in Glorantha (rqg) system, built from the RuneQuest Core Rulebook, The Red Book of Magic, Weapons & Equipment, and the Glorantha Bestiary: spells, skills, runes, cults, weapons, armor, gear, NPCs and creatures, plus a searchable drag-and-drop Compendium Browser.",
+  "version": "0.1.4",
+  "authors": [
+    {
+      "name": "Geek IO Dev Team"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "rqg",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.0.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/module.js"
+  ],
+  "styles": [
+    "styles/compendium-browser.css",
+    "styles/rqg-fixes.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "spirit-magic",
+      "label": "Spirit Magic",
+      "path": "packs/spirit-magic",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "rune-magic",
+      "label": "Rune Magic",
+      "path": "packs/rune-magic",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "sorcery",
+      "label": "Sorcery Spells",
+      "path": "packs/sorcery",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "runes",
+      "label": "Runes & Techniques",
+      "path": "packs/runes",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "cults",
+      "label": "Cults",
+      "path": "packs/cults",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "skills",
+      "label": "Skills",
+      "path": "packs/skills",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "passions",
+      "label": "Passions",
+      "path": "packs/passions",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "weapons",
+      "label": "Weapons & Shields",
+      "path": "packs/weapons",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "armor",
+      "label": "Armor",
+      "path": "packs/armor",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "gear",
+      "label": "Gear & Goods",
+      "path": "packs/gear",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "npcs",
+      "label": "NPCs & Creatures",
+      "path": "packs/npcs",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "bestiary",
+      "label": "Glorantha Bestiary",
+      "path": "packs/bestiary",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "descriptions",
+      "label": "Rules Descriptions",
+      "path": "packs/descriptions",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "species",
+      "label": "Species Templates",
+      "path": "packs/species",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "creation",
+      "label": "Adventurer Creation",
+      "path": "packs/creation",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {},
+      "system": "rqg"
+    },
+    {
+      "name": "creation-journals",
+      "label": "Homelands",
+      "path": "packs/creation-journals",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "RuneQuest Compendium",
+      "sorting": "m",
+      "color": "#5b1a18",
+      "folders": [
+        {
+          "name": "Magic",
+          "sorting": "m",
+          "color": null,
+          "packs": [
+            "spirit-magic",
+            "rune-magic",
+            "sorcery",
+            "runes",
+            "cults"
+          ]
+        },
+        {
+          "name": "Adventurers",
+          "sorting": "m",
+          "color": null,
+          "packs": [
+            "species",
+            "creation",
+            "creation-journals",
+            "skills",
+            "passions"
+          ]
+        },
+        {
+          "name": "Equipment",
+          "sorting": "m",
+          "color": null,
+          "packs": [
+            "weapons",
+            "armor",
+            "gear"
+          ]
+        },
+        {
+          "name": "Characters",
+          "sorting": "m",
+          "color": null,
+          "packs": [
+            "npcs",
+            "bestiary"
+          ]
+        },
+        {
+          "name": "Rules",
+          "sorting": "m",
+          "color": null,
+          "packs": [
+            "descriptions"
+          ]
+        }
+      ],
+      "packs": []
+    }
+  ],
+  "flags": {
+    "hotReload": {
+      "extensions": [
+        "css",
+        "hbs",
+        "json"
+      ],
+      "paths": [
+        "styles",
+        "templates",
+        "lang"
+      ]
+    }
+  }
+}

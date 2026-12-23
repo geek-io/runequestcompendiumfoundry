@@ -1,0 +1,61 @@
+<aside class="rqgcb-sidebar">
+  <div class="rqgcb-search">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="search" name="text" value="{{filters.text}}" placeholder="{{localize 'RQGCB.Browser.Search'}}" autocomplete="off">
+  </div>
+  <nav class="rqgcb-types">
+    {{#each types}}
+    <button type="button" class="rqgcb-type {{#if active}}active{{/if}}" data-action="selectType" data-type="{{id}}">
+      <i class="{{icon}}"></i><span class="label">{{label}}</span><span class="count">{{count}}</span>
+    </button>
+    {{/each}}
+  </nav>
+  <div class="rqgcb-filters">
+    {{#if options.books.length}}
+    <label>{{localize "RQGCB.Filters.Book"}}
+      <select data-filter="book">
+        <option value="">{{localize "RQGCB.Filters.Any"}}</option>
+        {{#each options.books}}<option value="{{value}}" {{#if (eq value ../filters.book)}}selected{{/if}}>{{label}}</option>{{/each}}
+      </select>
+    </label>
+    {{/if}}
+    {{#if options.folders.length}}
+    <label>{{localize "RQGCB.Filters.Folder"}}
+      <select data-filter="folder">
+        <option value="">{{localize "RQGCB.Filters.Any"}}</option>
+        {{#each options.folders}}<option value="{{this}}" {{#if (eq this ../filters.folder)}}selected{{/if}}>{{this}}</option>{{/each}}
+      </select>
+    </label>
+    {{/if}}
+    {{#if options.runes.length}}
+    <label>{{localize "RQGCB.Filters.Rune"}}
+      <select data-filter="rune">
+        <option value="">{{localize "RQGCB.Filters.Any"}}</option>
+        {{#each options.runes}}<option value="{{this}}" {{#if (eq this ../filters.rune)}}selected{{/if}}>{{this}}</option>{{/each}}
+      </select>
+    </label>
+    {{/if}}
+    {{#if options.points.length}}
+    <label>{{localize "RQGCB.Filters.Points"}}
+      <select data-filter="points">
+        <option value="">{{localize "RQGCB.Filters.Any"}}</option>
+        {{#each options.points}}<option value="{{this}}" {{#if (eq this ../filters.points)}}selected{{/if}}>{{#if (eq this "variable")}}{{localize "RQGCB.Detail.Variable"}}{{else}}{{this}}{{/if}}</option>{{/each}}
+      </select>
+    </label>
+    {{/if}}
+    {{#if options.categories.length}}
+    <label>{{localize "RQGCB.Filters.Category"}}
+      <select data-filter="category">
+        <option value="">{{localize "RQGCB.Filters.Any"}}</option>
+        {{#each options.categories}}<option value="{{this}}" {{#if (eq this ../filters.category)}}selected{{/if}}>{{this}}</option>{{/each}}
+      </select>
+    </label>
+    {{/if}}
+    <label class="rqgcb-check"><input type="checkbox" name="includeOthers" {{checked includeOthers}}> {{localize "RQGCB.Filters.IncludeOthers"}}</label>
+    <div class="rqgcb-buttons">
+      <button type="button" data-action="resetFilters"><i class="fa-solid fa-filter-circle-xmark"></i> {{localize "RQGCB.Browser.Reset"}}</button>
+      <button type="button" data-action="refreshIndex" data-tooltip="{{localize 'RQGCB.Browser.Refresh'}}"><i class="fa-solid fa-rotate"></i></button>
+    </div>
+    <p class="rqgcb-hint">{{localize "RQGCB.Browser.Hint"}}</p>
+  </div>
+</aside>

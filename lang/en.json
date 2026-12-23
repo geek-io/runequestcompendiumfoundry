@@ -1,0 +1,57 @@
+{
+  "RQGCB": {
+    "Browser": {
+      "Title": "RuneQuest Compendium Browser",
+      "Open": "RQG Compendium Browser",
+      "Search": "Search names, folders, runes…",
+      "Reset": "Reset filters",
+      "Refresh": "Re-read the compendium indexes",
+      "Hint": "Drag a row onto a character or NPC sheet (or the canvas, or the sidebar). Click to preview, double-click to open.",
+      "Results": "{count} results",
+      "NoResults": "Nothing matches these filters.",
+      "ShowMore": "Show more",
+      "OpenSheet": "Open sheet",
+      "Import": "Import to world",
+      "Imported": "Imported {name}.",
+      "DragHint": "Drag onto a sheet",
+      "PreviewEmpty": "Select an entry to read its description."
+    },
+    "Types": {
+      "all": "Everything",
+      "spiritMagic": "Spirit Magic",
+      "runeMagic": "Rune Magic",
+      "sorcery": "Sorcery",
+      "rune": "Runes & Techniques",
+      "cult": "Cults",
+      "skill": "Skills",
+      "passion": "Passions",
+      "weapon": "Weapons & Shields",
+      "armor": "Armor",
+      "gear": "Gear",
+      "character": "NPCs & Creatures",
+      "journal": "Journals",
+      "hitLocation": "Hit Locations",
+      "homeland": "Homelands",
+      "occupation": "Occupations"
+    },
+    "Filters": {
+      "Any": "Any",
+      "Book": "Book",
+      "Folder": "Folder",
+      "Rune": "Rune",
+      "Points": "Points",
+      "Category": "Category",
+      "IncludeOthers": "Include other compendiums"
+    },
+    "Sort": { "Name": "Name", "Type": "Type", "Points": "Points", "Price": "Price", "Folder": "Folder" },
+    "Detail": { "Pts": "pts", "Variable": "Variable", "Stackable": "Stackable", "OneUse": "One-use", "Base": "Base" },
+    "Facts": { "Runes": "Runes", "Summary": "Summary", "Folder": "Folder", "Source": "Source" },
+    "Settings": {
+      "IncludeOtherPacks": {
+        "Name": "Compendium Browser: include other compendiums",
+        "Hint": "Also list entries from other RuneQuest Item, Actor and Journal compendiums (world and other modules)."
+      }
+    },
+    "Keybinding": { "Open": "Open the RuneQuest Compendium Browser" }
+  }
+}
