@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
-      ZIP: runequestcompendiumfoundry.zip
+      ASSET: runequestcompendiumfoundry.zip
     steps:
       - uses: actions/checkout@v4
 
@@ -39,7 +39,7 @@ jobs:
       - name: Check the download URL matches the version
         if: steps.v.outputs.exists == 'false'
         run: |
-          want="https://github.com/${GITHUB_REPOSITORY}/releases/download/v${{ steps.v.outputs.version }}/$ZIP"
+          want="https://github.com/${GITHUB_REPOSITORY}/releases/download/v${{ steps.v.outputs.version }}/$ASSET"
           got=$(jq -r .download module.json)
           if [ "$got" != "$want" ]; then
             echo "module.json download is $got but should be $want"
@@ -51,7 +51,7 @@ jobs:
         run: |
           npm install --no-save
           npm run build:public
-          (cd dist/public && zip -r "$GITHUB_WORKSPACE/$ZIP" .)
+          (cd dist/public && zip -qr "$GITHUB_WORKSPACE/$ASSET" . -x '*/LOCK' '*/LOG')
           cp dist/public/module.json module.json
 
       - name: Release notes from the README changelog
@@ -76,5 +76,5 @@ jobs:
       - name: Create draft release
         if: steps.v.outputs.exists == 'false'
         run: |
-          gh release create "v${{ steps.v.outputs.version }}" "$ZIP" module.json --draft \
+          gh release create "v${{ steps.v.outputs.version }}" "$ASSET" module.json --draft \
             --target "$GITHUB_SHA" --title "v${{ steps.v.outputs.version }}" --notes-file notes.md
